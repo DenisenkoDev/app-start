@@ -1,0 +1,31 @@
+# Flutter
+client/.dart_tool/
+client/.packages
+client/build/
+client/ios/Flutter/Flutter.framework
+client/ios/Flutter/Flutter.podspec
+client/ios/Pods/
+client/ios/.symlinks/
+client/ios/Flutter/App.framework
+client/ios/ServiceDefinitions.json
+client/pubspec.lock
+
+# Android/Gradle
+client/android/.gradle/
+client/android/app/build/
+client/android/local.properties
+
+# iOS
+client/ios/DerivedData/
+client/ios/build/
+
+# Go
+server/bin/
+server/*.log
+server/*.out
+
+# Node/OS
+.DS_Store
+.idea/
+.vscode/
+

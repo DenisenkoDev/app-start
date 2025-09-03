@@ -1,0 +1,9 @@
+# Конфигурация для сервера на Go
+server:
+  host: "localhost"
+  port: 8085
+  database:
+    url: "postgres://user:password@localhost:5432/mydb"
+    max_connections: 100
+  log_level: "info"
+

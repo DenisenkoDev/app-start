@@ -1,0 +1,9 @@
+# Конфигурация для клиента на Flutter
+client:
+  api:
+    base_url: "http://localhost:8085"
+    timeout: 5000
+  theme:
+    primary_color: "#FF5733"
+    dark_mode: false
+  language: "en"

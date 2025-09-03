@@ -1,0 +1,10 @@
+{
+  "title": "My App",
+  "helloWorld": "Hello, World!",
+  "@title": {
+    "description": "The title of the app"
+  },
+  "@helloWorld": {
+    "description": "A greeting message"
+  }
+}

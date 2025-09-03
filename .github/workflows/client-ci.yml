@@ -1,0 +1,29 @@
+name: client-ci
+on: [push, pull_request]
+
+jobs:
+  flutter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: 'stable'
+      - name: Pub get
+        run: flutter pub get
+        working-directory: client
+      - name: Analyze
+        run: flutter analyze
+        working-directory: client
+      - name: Test
+        run: flutter test
+        working-directory: client
+      - name: Build web
+        run: flutter build web --release
+        working-directory: client
+      - name: Upload web artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-build
+          path: client/build/web
+
